@@ -2,7 +2,7 @@
 
 import { Canvas, useFrame } from "@react-three/fiber"
 import { useMemo, useRef } from "react"
-import { Vector2, Color } from "three"
+import { Vector2, Color, Mesh, BufferGeometry, ShaderMaterial } from "three"
 
 const VeoShader = {
   vertexShader: `
@@ -82,7 +82,7 @@ const VeoShader = {
 }
 
 function ShaderPlane() {
-  const mesh = useRef(null)
+  const mesh = useRef<Mesh<BufferGeometry, ShaderMaterial>>(null)
   
   const uniforms = useMemo(
     () => ({
