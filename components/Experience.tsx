@@ -9,22 +9,23 @@ import { motion } from "framer-motion"
 
 const experience = [
   {
-    role: "Full Stack Engineer",
-    company: "Freelance / Projects",
-    period: "2023 - Present",
-    description: "Developed and deployed multiple full-stack applications including NeighborDrive and InsightEngine. Specialized in Next.js and AI integrations."
-  },
-  {
     role: "Software Engineering Intern",
-    company: "Previous Company",
-    period: "2022 - 2023",
-    description: "Contributed to backend microservices and optimized database queries. Gained experience with Docker and Kubernetes."
+    company: "RecruitMate",
+    period: "Aug 2024 - May 2025",
+    description: [
+      "Improved Time to Interactive by 380ms (2.1s → 1.72s) via Next.js Server Components.",
+      "Designed Prisma schema for 40+ universities maintaining sub-50ms queries.",
+      "Optimized LCP reducing bundle size by 28%."
+    ]
   },
   {
-    role: "Open Source Contributor",
-    company: "GitHub",
-    period: "2021 - 2022",
-    description: "Actively contributed to various open-source repositories, focusing on React infrastructure and developer tools."
+    role: "Graduate Teaching Assistant",
+    company: "University of Notre Dame",
+    period: "Aug 2024 - Dec 2025",
+    description: [
+      "Directed weekly technical labs for 50+ students in Data Structures & Algorithms.",
+      "Conducted code reviews for C++ and Java implementations of Hash Maps, Trees, and Graphs."
+    ]
   }
 ]
 
@@ -40,9 +41,6 @@ export function Experience() {
         <h2 className="text-4xl md:text-5xl font-bold mb-4">
           My <span className="text-veo-blue">Experience</span>
         </h2>
-        <p className="text-muted-foreground">
-          3+ Years of Experience across Full Stack & AI Engineering
-        </p>
       </motion.div>
 
       <div className="max-w-3xl mx-auto space-y-8">
@@ -62,7 +60,11 @@ export function Experience() {
               <span className="text-sm text-muted-foreground font-mono">{item.period}</span>
             </div>
             <h4 className="text-lg text-veo-blue mb-2">{item.company}</h4>
-            <p className="text-muted-foreground">{item.description}</p>
+            <ul className="list-disc pl-5 space-y-2 text-muted-foreground group-hover:text-white/90 transition-colors">
+              {item.description.map((point, i) => (
+                <li key={i}>{point}</li>
+              ))}
+            </ul>
           </motion.div>
         ))}
       </div>
