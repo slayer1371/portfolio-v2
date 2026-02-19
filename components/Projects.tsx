@@ -69,9 +69,9 @@ const projects = [
     title: "DevFlow",
     category: "DevTools • Collaboration",
     description: [
-      "Real-time Collaborative Code Editor similar to Google Docs.",
-      "Achieved sub-30ms synchronization latency using Operational Transformation.",
-      "Engineered custom WebSocket server for high-throughput concurrency."
+      "Reduced database write load by 80% via Redis write-behind caching, persisting to PostgreSQL every 60s or on session end.",
+      "Achieved <50ms end-to-end typing latency by building a custom WebSocket broadcast server, supporting 100+ concurrent rooms on a single node.",
+      "Accelerated dev cycle by 30% through Turborepo monorepo with shared types between Next.js client and Express backend."
     ],
     tags: ["Next.js", "Node.js", "WebSockets", "Monaco Editor"],
     link: "https://devflow-umber.vercel.app/",
