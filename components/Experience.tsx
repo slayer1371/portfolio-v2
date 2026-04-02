@@ -9,6 +9,17 @@ import { motion } from "framer-motion"
 
 const experience = [
   {
+    role: "Full-Stack Engineer (Contract)",
+    company: "AI-Powered Academic Assessment Platform",
+    period: "Mar 2026 – Present",
+    description: [
+      "Engineered an automated grading pipeline using Google GenAI and Tesseract OCR, achieving high-precision extraction of handwritten student responses and checkmark detection while ignoring teacher annotations.",
+      "Designed a relational schema in PostgreSQL/Prisma to support hierarchical curriculum standards and multi-part assessment questions (e.g., 1a, 1b), enabling granular mastery tracking across 10,000+ data points.",
+      "Implemented Upstash Redis for API rate limiting and utilized Edge Middleware for secure, low-latency route protection and session management via NextAuth.js.",
+      "Architected a CI/CD pipeline using GitHub Actions to enforce strict TypeScript adherence and zero-lint-error deployments to Vercel, integrated with AWS S3 for scalable PDF storage."
+    ]
+  },
+  {
     role: "Software Engineering Intern",
     company: "RecruitMate",
     period: "Aug 2024 - May 2025",
